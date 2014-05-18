@@ -1,5 +1,3 @@
-Welcome to the Viso Ontology Wiki!
-
 This is new VISO/Ontology repository, stable parts form the [legacy VISO ontologies](https://github.com/viso-ontology/legacy-ontologies) will be moved here to offer a stable, lean core and allow others to extend the ontology easily.
 
 ###Forking
