@@ -1,4 +1,10 @@
-Welcome to the viso-ontology wiki!
+Welcome to the Viso Ontology Wiki!
+
+This is new VISO/Ontology repository, stable parts form the [legacy VISO ontologies](https://github.com/viso-ontology/legacy-ontologies) will be moved here to offer a stable, lean core and allow others to extend the ontology easily.
+
+###Forking
+If you decide to fork VISO (feel free to do so!), please use a sorted Turtle notation as it is offered, for example, by TopBraid Composer (Settings… -> Input/Output) in order to ease later merging of your extensions.
+
 
 ###Licensing
 
