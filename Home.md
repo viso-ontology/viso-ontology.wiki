@@ -4,7 +4,7 @@ This is new VISO/Ontology repository, stable parts form the [legacy VISO ontolog
 If you decide to fork VISO (feel free to do so!), please use a sorted Turtle notation as it is offered, for example, by TopBraid Composer (Settings… -> Input/Output) in order to ease later merging of your extensions.
 
 ###Discussing Terms and Collecting Issues
-Please use our [Q&A-Site](http://141.76.68.42/question2answer) to discuss ontology terms and vote for good definitions, which is interlinked with our detailed documentation generated from (the full-size legacy version of) VISO. If you don't like to register, you may also use the Github issue tracker.
+Please use our [Q&A-Site](http://141.76.68.42/question2answer) (currently down) to discuss ontology terms and vote for good definitions, which is interlinked with our detailed documentation generated from (the full-size legacy version of) VISO. If you don't like to register, you may also use the Github issue tracker.
 
 ###Licensing
 
