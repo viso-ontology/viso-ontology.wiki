@@ -1,4 +1,4 @@
-All VISO ontology modules can be downloaded from [GitHub](https://github.com/viso-ontology/viso-ontology/tree/master/src/main/resources/modules).
+All VISO ontology modules can be [downloaded from GitHub](https://github.com/viso-ontology/viso-ontology/tree/master/src/main/resources/modules).
 
 You may also directly retrieve the ontology (modules) from their URI, which is dereferencable and will return the ontology as **application/x-turtle** if you do not explicitly request **text/html** (which will show you the documentation).
 
