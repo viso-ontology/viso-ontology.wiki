@@ -1,4 +1,4 @@
-This is new **Visualisation Ontology** (VISO) repository. Parts from the [legacy VISO ontologies](https://github.com/viso-ontology/legacy-ontologies) will be moved here to offer a stable, lean core and allow others to extend the ontology easily. For an example of the usage of VISO visit the [RVL project](https://github.com/semvis/rvl) .
+This is new **Visualisation Ontology** (VISO) repository. Parts from the [legacy VISO ontologies](https://github.com/viso-ontology/legacy-ontologies) will be moved here to offer a stable, lean core and allow others to extend the ontology easily. For an example of the usage of VISO visit the [RVL project](https://github.com/semvis/rvl/wiki) .
 
 ### Documentation
 A human readable documentation of VISO is provided at http://purl.org/viso/. See also our hints for [[downloading|Download]] VISO.
