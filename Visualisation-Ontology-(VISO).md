@@ -4,7 +4,7 @@ This is new **Visualisation Ontology** (VISO) repository. Parts from the [legacy
 A human readable documentation of VISO is provided at http://purl.org/viso/. See also our hints for [[downloading|Download]] VISO.
 
 ### Discussing Terms and Collecting Issues
-You may use the Github issue tracker to suggest changes to VISO or discuss terms. 
+You may use the GitHub issue tracker to suggest changes to VISO or discuss terms. 
 <!--Our [Q&A-Site](http://141.76.68.42/question2answer) is currently down. will be fixed if to discuss ontology terms and vote for good definitions, which is interlinked with our detailed documentation generated from (the full-size legacy version of) VISO. -->
 
 ### Forking VISO
