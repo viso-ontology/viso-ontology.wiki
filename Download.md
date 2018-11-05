@@ -6,5 +6,5 @@ So opening http://purl.org/viso/graphic/ with a browser will show you the docume
 
 ``curl -L http://purl.org/viso/graphic/ -H "Accept: application/x-turtle"``
 
-will give you the ontology in turtle serialization instead.
+will give you the ontology in turtle serialization instead. Based on this mechanism, you should also be able to point your  development environment such as [Protégé](https://protegewiki.stanford.edu) or [TopBraid Composer](https://www.topquadrant.com) to VISO and let it download the modules.
 Let us know about any problems you may experience accessing the ontology with other user agents.
